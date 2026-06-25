@@ -8,7 +8,7 @@ import { FiSend } from "react-icons/fi";
 import { RiZzzFill } from "react-icons/ri";
 import { io } from "socket.io-client";
 
-let socket = io("http://rizzchat-be-12e0.onrender.com/");
+let socket = io("https://rizzchat-be-12e0.onrender.com/");
 
 function Home(){
 
